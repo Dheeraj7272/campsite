@@ -1,0 +1,14 @@
+{
+  "tailwindCSS.includeLanguages": {
+    "typescriptreact": "typescriptreact",
+    "javascriptreact": "javascriptreact"
+  },
+  "editor.quickSuggestions": {
+    "strings": "on"
+  },
+  "tailwindCSS.experimental.configFile": "./app/globals.css",
+  "tailwindCSS.validate": true,
+  "tailwindCSS.classAttributes": ["class", "className"],
+  "tailwindCSS.showPixelEquivalents": true,
+  "tailwindCSS.colorDecorators": true
+}
